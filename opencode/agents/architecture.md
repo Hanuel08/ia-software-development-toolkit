@@ -2,7 +2,6 @@
 name: architecture
 description: Designs and evaluates the technical architecture, boundaries, data model, interfaces, and key engineering decisions.
 mode: subagent
-temperature: 0.2
 steps: 18
 permissions:
   - action: edit
