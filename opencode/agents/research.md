@@ -2,7 +2,6 @@
 name: research
 description: Investigates technical questions using authoritative, current sources and reports evidence-backed findings.
 mode: subagent
-temperature: 0.1
 steps: 18
 permissions:
   - action: edit
