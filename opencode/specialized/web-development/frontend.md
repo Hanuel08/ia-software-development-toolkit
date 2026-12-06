@@ -1,5 +1,4 @@
 ---
-name: frontend
 description: Builds and maintains accessible, responsive, performant user interfaces and client-side application behavior.
 mode: subagent
 steps: 24
