@@ -59,7 +59,9 @@ The source repository keeps files organized for maintainability; the installatio
 - Specialized agents: `.opencode/agents/specialized/<category>/<agent>.md`
 - Commands: `.opencode/commands/`
 
-The `-n` flag prevents the standards copy from overwriting existing files. Review any name collisions and merge the toolkit guidance with existing project standards. If the project already has `AGENTS.md`, merge the generated `AGENTS.md.toolkit-template` into it manually.\n\nGlobal agents and commands can instead be installed under `~/.config/opencode/agents/` and `~/.config/opencode/commands/`. For most users, project-level installation is easier to version and share with a team.
+The `-n` flag prevents the standards copy from overwriting existing files. Review any name collisions and merge the toolkit guidance with existing project standards. If the project already has `AGENTS.md`, merge the generated `AGENTS.md.toolkit-template` into it manually.
+
+Global agents and commands can instead be installed under `~/.config/opencode/agents/` and `~/.config/opencode/commands/`. For most users, project-level installation is easier to version and share with a team.
 
 ## Core agents
 
