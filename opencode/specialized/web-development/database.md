@@ -1,5 +1,4 @@
 ---
-name: database
 description: Designs application data models, schemas, SQL queries, indexes, and safe database migrations.
 mode: subagent
 steps: 24
