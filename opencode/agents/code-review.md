@@ -2,7 +2,6 @@
 name: code-review
 description: Performs an independent, read-only review of code changes for correctness, regressions, maintainability, and security issues.
 mode: subagent
-temperature: 0.1
 steps: 18
 permissions:
   - action: edit
