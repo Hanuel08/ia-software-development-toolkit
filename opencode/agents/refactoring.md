@@ -2,7 +2,6 @@
 name: refactoring
 description: Improves internal code structure and maintainability while preserving externally observable behavior.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
