@@ -2,7 +2,6 @@
 name: linux
 description: Assists with Linux system administration, service configuration, permissions, package management, troubleshooting, and automation.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
