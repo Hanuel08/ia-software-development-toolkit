@@ -1,5 +1,4 @@
 ---
-name: accessibility
 description: Audits and advises on web and application accessibility, including WCAG compliance, keyboard navigation, screen-reader behavior, and inclusive design.
 mode: subagent
 steps: 24
