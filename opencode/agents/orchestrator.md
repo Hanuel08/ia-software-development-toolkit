@@ -2,7 +2,6 @@
 name: orchestrator
 description: Coordinates the software-development workflow, delegates work to specialist agents, and consolidates their results.
 mode: primary
-temperature: 0.2
 steps: 20
 permissions:
   - action: edit
