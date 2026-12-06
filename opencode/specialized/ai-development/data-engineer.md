@@ -1,5 +1,4 @@
 ---
-name: data-engineer
 description: Builds reliable data ingestion, transformation, validation, and delivery pipelines for application and analytics workloads.
 mode: subagent
 steps: 24
