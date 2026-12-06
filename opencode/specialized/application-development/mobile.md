@@ -1,5 +1,4 @@
 ---
-name: mobile
 description: Builds native mobile application features with platform-appropriate architecture, lifecycle handling, accessibility, and testing.
 mode: subagent
 steps: 24
