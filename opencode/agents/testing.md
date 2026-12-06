@@ -2,7 +2,6 @@
 name: testing
 description: Designs, creates, and runs appropriate automated tests to verify requirements and prevent regressions.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
