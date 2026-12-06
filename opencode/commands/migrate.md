@@ -10,7 +10,7 @@ $ARGUMENTS
 
 ## Workflow
 1. Classify the migration: schema, data, dependency, runtime, or infrastructure.
-2. Delegate planning to `planning`; consult `architecture` and the relevant database or infrastructure specialist.
+2. Delegate planning to `planning`; consult `architecture` and the exact specialist IDs that match the migration: `specialized/web-development/database`, `specialized/infrastructure/database-admin`, `specialized/infrastructure/cloud`, or `specialized/infrastructure/linux`.
 3. Identify compatibility requirements, data-loss risks, downtime, and affected consumers.
 4. Define a rollback or forward-recovery procedure and explain its limitations.
 5. Prepare a dry run using a safe local or staging environment.
