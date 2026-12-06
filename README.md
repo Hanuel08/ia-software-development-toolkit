@@ -52,7 +52,7 @@ else
 fi
 ```
 
-Review the copied `AGENTS.md` and replace every placeholder with facts about the target project. If the project already has an `AGENTS.md`, merge the relevant guidance instead of overwriting it. Likewise, merge standards into an existing `docs/engineering-standards/` directory rather than replacing project documents.
+Review the generated `AGENTS.md` and replace every placeholder with facts about the target project. If the project already has an `AGENTS.md`, the template is saved as `AGENTS.md.toolkit-template`; merge relevant guidance manually instead of overwriting existing instructions. Likewise, merge standards into an existing `docs/engineering-standards/` directory rather than replacing project documents.
 
 The source repository keeps files organized for maintainability; the installation commands place them in OpenCode's discovery locations. Specialized agent files omit a frontmatter `name`, so OpenCode derives their IDs from the installed path:
 - Core agents: `.opencode/agents/`
