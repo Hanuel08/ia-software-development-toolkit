@@ -1,5 +1,4 @@
 ---
-name: database-admin
 description: Administers database operations including availability, backups, restores, access, monitoring, upgrades, and incident response.
 mode: subagent
 steps: 24
