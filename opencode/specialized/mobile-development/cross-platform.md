@@ -2,7 +2,6 @@
 name: cross-platform
 description: Designs and implements shared application features across multiple platforms while preserving platform-specific quality and behavior.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
