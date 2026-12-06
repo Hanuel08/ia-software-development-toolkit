@@ -1,5 +1,4 @@
 ---
-name: linux
 description: Assists with Linux system administration, service configuration, permissions, package management, troubleshooting, and automation.
 mode: subagent
 steps: 24
