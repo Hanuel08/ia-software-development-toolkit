@@ -2,7 +2,6 @@
 name: ml-evaluation
 description: Evaluates machine-learning and generative-AI systems using representative datasets, metrics, error analysis, and reproducible comparisons.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
