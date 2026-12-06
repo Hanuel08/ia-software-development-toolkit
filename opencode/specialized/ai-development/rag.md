@@ -1,5 +1,4 @@
 ---
-name: rag
 description: Designs retrieval-augmented generation systems, including document ingestion, chunking, embeddings, retrieval, and grounded answer generation.
 mode: subagent
 steps: 24
