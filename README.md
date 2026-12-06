@@ -43,18 +43,23 @@ mkdir -p .opencode/agents/specialized .opencode/commands docs/engineering-standa
 cp -R "$TOOLKIT/opencode/agents/." .opencode/agents/
 cp -R "$TOOLKIT/opencode/specialized/." .opencode/agents/specialized/
 cp -R "$TOOLKIT/opencode/commands/." .opencode/commands/
-cp -R "$TOOLKIT/standards/." docs/engineering-standards/
-cp "$TOOLKIT/templates/AGENTS.md.template" ./AGENTS.md
+cp -Rn "$TOOLKIT/standards/." docs/engineering-standards/
+
+if [ ! -e AGENTS.md ]; then
+  cp "$TOOLKIT/templates/AGENTS.md.template" ./AGENTS.md
+else
+  cp "$TOOLKIT/templates/AGENTS.md.template" ./AGENTS.md.toolkit-template
+fi
 ```
 
 Review the copied `AGENTS.md` and replace every placeholder with facts about the target project. If the project already has an `AGENTS.md`, merge the relevant guidance instead of overwriting it. Likewise, merge standards into an existing `docs/engineering-standards/` directory rather than replacing project documents.
 
-The source repository keeps files organized for maintainability; the installation commands place them in OpenCode's discovery locations:
+The source repository keeps files organized for maintainability; the installation commands place them in OpenCode's discovery locations. Specialized agent files omit a frontmatter `name`, so OpenCode derives their IDs from the installed path:
 - Core agents: `.opencode/agents/`
 - Specialized agents: `.opencode/agents/specialized/<category>/<agent>.md`
 - Commands: `.opencode/commands/`
 
-Global agents and commands can instead be installed under `~/.config/opencode/agents/` and `~/.config/opencode/commands/`. For most users, project-level installation is easier to version and share with a team.
+The `-n` flag prevents the standards copy from overwriting existing files. Review any name collisions and merge the toolkit guidance with existing project standards. If the project already has `AGENTS.md`, merge the generated `AGENTS.md.toolkit-template` into it manually.\n\nGlobal agents and commands can instead be installed under `~/.config/opencode/agents/` and `~/.config/opencode/commands/`. For most users, project-level installation is easier to version and share with a team.
 
 ## Core agents
 
