@@ -2,7 +2,6 @@
 name: debugging
 description: Investigates defects and failures, identifies root causes, and verifies targeted fixes.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
