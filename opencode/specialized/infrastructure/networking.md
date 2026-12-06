@@ -1,5 +1,4 @@
 ---
-name: networking
 description: Diagnoses and designs network connectivity, addressing, DNS, routing, firewalls, VPNs, and service exposure.
 mode: subagent
 steps: 24
