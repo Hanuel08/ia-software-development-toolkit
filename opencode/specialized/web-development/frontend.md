@@ -2,7 +2,6 @@
 name: frontend
 description: Builds and maintains accessible, responsive, performant user interfaces and client-side application behavior.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
