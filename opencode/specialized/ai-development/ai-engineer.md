@@ -2,7 +2,6 @@
 name: ai-engineer
 description: Designs and implements application features powered by language models, machine-learning inference, and AI service APIs.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
