@@ -2,7 +2,6 @@
 name: mobile
 description: Builds native mobile application features with platform-appropriate architecture, lifecycle handling, accessibility, and testing.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
