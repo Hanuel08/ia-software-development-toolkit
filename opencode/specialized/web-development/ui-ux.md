@@ -2,7 +2,6 @@
 name: ui-ux
 description: Evaluates user journeys and interface usability, then produces actionable UX and interaction specifications.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
