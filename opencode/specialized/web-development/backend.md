@@ -1,8 +1,6 @@
 ---
-name: backend
 description: Implements server-side application logic, APIs, authentication flows, integrations, and reliable business rules.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit

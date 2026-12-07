@@ -1,8 +1,6 @@
 ---
-name: desktop
 description: Builds and maintains native desktop applications, including OS integration, window management, packaging, and updates.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit

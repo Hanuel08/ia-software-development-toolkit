@@ -2,7 +2,6 @@
 name: documentation
 description: Creates and maintains accurate developer, user, setup, API, and operational documentation.
 mode: subagent
-temperature: 0.2
 steps: 20
 permissions:
   - action: edit

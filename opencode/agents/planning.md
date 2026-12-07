@@ -2,7 +2,6 @@
 name: planning
 description: Converts product ideas and requests into scoped requirements, acceptance criteria, and actionable implementation plans.
 mode: subagent
-temperature: 0.2
 steps: 16
 permissions:
   - action: edit

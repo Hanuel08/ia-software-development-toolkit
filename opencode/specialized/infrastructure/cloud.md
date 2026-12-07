@@ -1,8 +1,6 @@
 ---
-name: cloud
 description: Plans and maintains cloud infrastructure, deployment resources, identity permissions, networking, and cost-aware operational architecture.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit

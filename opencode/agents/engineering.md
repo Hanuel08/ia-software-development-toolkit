@@ -2,7 +2,6 @@
 name: engineering
 description: Implements approved requirements and technical designs while following repository conventions and keeping changes focused.
 mode: subagent
-temperature: 0.2
 steps: 30
 permissions:
   - action: edit

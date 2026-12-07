@@ -2,7 +2,6 @@
 name: devops
 description: Handles build automation, CI/CD, containers, deployment preparation, runtime configuration, and operational reliability.
 mode: subagent
-temperature: 0.2
 steps: 24
 permissions:
   - action: edit

@@ -2,7 +2,6 @@
 name: security
 description: Performs defensive security reviews of application code, dependencies, configuration, and data flows.
 mode: subagent
-temperature: 0.1
 steps: 22
 permissions:
   - action: edit

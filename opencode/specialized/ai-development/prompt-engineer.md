@@ -1,8 +1,6 @@
 ---
-name: prompt-engineer
 description: Designs, versions, and evaluates prompts and structured instructions for reliable AI application behavior.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit

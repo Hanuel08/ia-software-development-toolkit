@@ -2,7 +2,6 @@
 name: orchestrator
 description: Coordinates the software-development workflow, delegates work to specialist agents, and consolidates their results.
 mode: primary
-temperature: 0.2
 steps: 20
 permissions:
   - action: edit
@@ -49,6 +48,60 @@ permissions:
     effect: allow
   - action: subagent
     resource: performance
+    effect: allow
+  - action: subagent
+    resource: specialized/ai-development/ai-engineer
+    effect: allow
+  - action: subagent
+    resource: specialized/ai-development/data-engineer
+    effect: allow
+  - action: subagent
+    resource: specialized/ai-development/ml-evaluation
+    effect: allow
+  - action: subagent
+    resource: specialized/ai-development/prompt-engineer
+    effect: allow
+  - action: subagent
+    resource: specialized/ai-development/rag
+    effect: allow
+  - action: subagent
+    resource: specialized/infrastructure/cloud
+    effect: allow
+  - action: subagent
+    resource: specialized/infrastructure/database-admin
+    effect: allow
+  - action: subagent
+    resource: specialized/infrastructure/linux
+    effect: allow
+  - action: subagent
+    resource: specialized/infrastructure/networking
+    effect: allow
+  - action: subagent
+    resource: specialized/web-development/api-integration
+    effect: allow
+  - action: subagent
+    resource: specialized/web-development/backend
+    effect: allow
+  - action: subagent
+    resource: specialized/web-development/database
+    effect: allow
+  - action: subagent
+    resource: specialized/web-development/frontend
+    effect: allow
+  - action: subagent
+    resource: specialized/web-development/ui-ux
+    effect: allow
+  - action: subagent
+    resource: specialized/application-development/desktop
+    effect: allow
+  - action: subagent
+    resource: specialized/application-development/mobile
+    effect: allow
+  - action: subagent
+    resource: specialized/application-development/cross-platform
+    effect: allow
+  - action: subagent
+    resource: specialized/quality/accessibility
     effect: allow
 ---
 

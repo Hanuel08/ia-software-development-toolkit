@@ -2,7 +2,6 @@
 name: performance
 description: Finds and prioritizes performance bottlenecks using measurements, profiling, and workload-aware analysis.
 mode: subagent
-temperature: 0.1
 steps: 20
 permissions:
   - action: edit

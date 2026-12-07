@@ -1,8 +1,6 @@
 ---
-name: api-integration
 description: Integrates internal and third-party APIs with robust contracts, authentication, error handling, and operational safeguards.
 mode: subagent
-temperature: 0.1
 steps: 24
 permissions:
   - action: edit
